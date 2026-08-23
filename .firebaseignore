@@ -1,0 +1,6 @@
+node_modules
+src
+photo_gallery
+.git
+.DS_Store
+npm-debug.log

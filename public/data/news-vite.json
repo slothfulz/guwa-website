@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-23T00:00:00Z",
+  "items": [
+    {
+      "category": "GUWA Announcements",
+      "date": "2026-06-23",
+      "title": "GUWA community briefing placeholder",
+      "summary": "Use this entry for association announcements, member news, meeting notices, and event recaps once GUWA's editorial workflow is active.",
+      "source": "GUWA editorial desk",
+      "url": "#"
+    },
+    {
+      "category": "Upper West / Ghana",
+      "date": "2026-06-23",
+      "title": "Upper West regional digest placeholder",
+      "summary": "This slot is designed for AI-curated summaries of Upper West development, culture, education, health, and hometown news from trusted sources.",
+      "source": "Curated source placeholder",
+      "url": "#"
+    },
+    {
+      "category": "NYC Diaspora",
+      "date": "2026-06-23",
+      "title": "NYC Ghanaian diaspora update placeholder",
+      "summary": "A daily completion can summarize relevant local events, civic resources, consular reminders, and diaspora stories for the GUWA audience.",
+      "source": "Curated source placeholder",
+      "url": "#"
+    },
+    {
+      "category": "Culture",
+      "date": "2026-06-23",
+      "title": "Language and heritage feature placeholder",
+      "summary": "Reserve this category for member stories, language resources, oral history projects, music, food, and Upper West cultural education.",
+      "source": "GUWA culture desk",
+      "url": "#"
+    }
+  ]
+}
