@@ -1,6 +1,6 @@
 # GUWA Vite React Web App
 
-This is the React web application version of the GUWA static mockup.
+This is the React web application version of the GUWA non profit website. 
 
 ## Run locally
 
